@@ -42,13 +42,11 @@
 | PC1 a PC4 | 192.168.10.2 a 192.168.10.5 |
 | Laptop1 a Laptop4 | 192.168.20.1 a 192.168.20.4 |
 
-## Passo a passo
-
-### Passo 1: organizar os cabos
+### - Organizar os cabos
 
 Em cada switch de acesso, ligue o PC na Fa0/1 e o notebook na Fa0/2, com cabo de cobre direto (*straight-through*), da FastEthernet0 do dispositivo até a porta do switch. Deixe as demais portas sem cabo, com exceção do uplink.
 
-### Passo 2: criar as VLANs
+### - Criar as VLANs
 
 Acesse a CLI de cada switch de acesso (aba **CLI**) e execute:
 
@@ -64,7 +62,7 @@ vlan 20
 end
 ```
 
-### Passo 3: associar as portas às VLANs
+### - Associar as portas às VLANs
 
 Execute nos quatro switches de acesso (SW-EDGE-01 a SW-EDGE-04):
 
@@ -81,13 +79,13 @@ interface fastEthernet 0/2
 end
 ```
 
-### Passo 4: salvar a configuração
+### - Salvar a configuração
 
 ```
 copy running-config startup-config
 ```
 
-### Passo 5: configurar o IP dos dispositivos
+### - Configurar o IP dos dispositivos
 
 Em cada PC e notebook, abra **Desktop > IP Configuration**, escolha **Static** e preencha o IP e a máscara conforme a tabela de endereçamento. O gateway fica em branco.
 
