@@ -131,5 +131,3 @@ Use **Desktop > Command Prompt** em cada dispositivo.
 > O primeiro ping pode dar timeout por causa do ARP; repita uma vez antes de concluir.
 
 ## Evidências
-
-Adicione aqui as capturas de tela da simulação (saída de `show vlan brief`, `show interfaces status` e dos testes de ping).
