@@ -1,22 +1,5 @@
 # Ambiente hierárquico: VLANs de acesso (Atividade 06)
 
-Tutorial de configuração das VLANs 10 (ALUNOS) e 20 (VISITANTES) nos switches da camada de acesso (Edge), no Cisco Packet Tracer.
-
-**Arquivo da simulação:** `Aula_de_switches_16_10.pkt`
-**Curso:** Redes de Computadores, IFRO
-**Disciplina:** Comutação de Redes Locais
-
-## Sumário
-
-- [Visão geral da topologia](#visão-geral-da-topologia)
-- [Objetivo](#objetivo)
-- [Mapeamento das interfaces](#mapeamento-das-interfaces)
-- [Passo a passo](#passo-a-passo)
-- [Comandos usados](#comandos-usados)
-- [Verificação](#verificação)
-- [Teste de conectividade](#teste-de-conectividade)
-- [Evidências](#evidências)
-
 ## Visão geral da topologia
 
 | Camada | Equipamentos |
