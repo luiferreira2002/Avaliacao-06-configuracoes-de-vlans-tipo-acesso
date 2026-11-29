@@ -132,8 +132,6 @@ Use **Desktop > Command Prompt** em cada dispositivo.
 | Mesma VLAN 20 | Laptop1 | `ping 192.168.20.4` | Responde |
 | VLANs diferentes | PC1 | `ping 192.168.20.1` | Falha (*Request timed out*) |
 
-> O primeiro ping pode dar timeout por causa do ARP; repita uma vez antes de concluir.
-
 ## Evidências
 
 <img width="637" height="823" alt="Captura de tela 2026-11-29 175841" src="https://github.com/user-attachments/assets/c49f69e3-d639-459c-a86d-f28c4beb3710" />
