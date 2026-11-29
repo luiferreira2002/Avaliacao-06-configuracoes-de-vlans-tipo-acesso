@@ -10,6 +10,10 @@
 | Acesso (Edge) | SW-EDGE-01 a SW-EDGE-04 (Cisco 2960-24TT) |
 | Dispositivos finais | PC1 a PC4, Laptop1 a Laptop4, Server1 |
 
+## Topologia
+
+<img width="914" height="632" alt="Captura de tela 2026-11-29 174257" src="https://github.com/user-attachments/assets/0cbdc08b-bad2-4c01-95ec-869f97fe1a50" />
+
 ## Objetivo
 
 - Criar a VLAN 10 (ALUNOS) e a VLAN 20 (VISITANTES) em todos os switches de acesso.
