@@ -1,4 +1,4 @@
-# Ambiente hierárquico: VLANs de acesso (Atividade 06)
+# Atividade 06: VLANs de acesso
 
 ## Visão geral da topologia
 
