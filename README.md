@@ -135,3 +135,10 @@ Use **Desktop > Command Prompt** em cada dispositivo.
 > O primeiro ping pode dar timeout por causa do ARP; repita uma vez antes de concluir.
 
 ## Evidências
+
+<img width="637" height="823" alt="Captura de tela 2026-11-29 175841" src="https://github.com/user-attachments/assets/c49f69e3-d639-459c-a86d-f28c4beb3710" />
+
+<img width="638" height="787" alt="Captura de tela 2026-11-29 180017" src="https://github.com/user-attachments/assets/9b98d6ad-1c57-4655-8931-3e6566e211bc" />
+
+<img width="634" height="823" alt="Captura de tela 2026-11-29 175634" src="https://github.com/user-attachments/assets/4a70350e-5422-4b9c-b69e-d3cf4520a2f7" />
+
